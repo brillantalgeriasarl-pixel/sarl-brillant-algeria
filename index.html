@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brillant Algeria — Fabrication de tapis et moquettes | SARL Brillant Algérie</title>
+  <meta name="description" content="SARL Brillant Algérie — Fabrication de tapis et moquettes : salon, chambre, cuisine, couloir, tapis de prière et salle de bain. Commandes sur mesure. Dimanche à jeudi, 08h00 – 16h00.">
+  <meta name="theme-color" content="#0f4c3d">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f4c3d'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23f2e6c4' text-anchor='middle'>B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barre supérieure -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-hours">🕘 Dimanche – Jeudi · 08:00 – 16:00 &nbsp;·&nbsp; Vendredi &amp; samedi : fermé*</span>
+      <span id="openStatus" class="status-badge" role="status">● Vérification des horaires…</span>
+    </div>
+  </div>
+  <p class="topbar-note">* Ouverture possible le samedi en cas de commande.</p>
+
+  <!-- En-tête -->
+  <header id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#accueil" aria-label="Brillant Algeria — Accueil">
+        <span class="logo-mark">B</span>
+        <span class="logo-text">Brillant <strong>Algeria</strong><small>Fabrication de tapis et moquettes</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#tapis">Nos tapis</a>
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#processus">Processus</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:0560137621">📞 0560 137 621</a>
+        <a class="btn btn-gold" href="https://wa.me/213560137621?text=Bonjour%20Brillant%20Algeria%2C%20je%20souhaite%20un%20devis%20pour%20un%20tapis." target="_blank" rel="noopener">WhatsApp</a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Héros -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">✦ SARL Brillant Algérie — Fabrication locale</p>
+          <h1>Des tapis qui font <em>briller</em> chaque pièce.</h1>
+          <p class="lead">Salon, chambre, cuisine, couloir, prière ou salle de bain&nbsp;: nous fabriquons des tapis et des moquettes adaptés à votre intérieur, vos mesures et vos goûts.</p>
+          <div class="hero-cta">
+            <a class="btn btn-dark" href="#tapis">Découvrir nos tapis ↓</a>
+            <a class="btn btn-outline" href="tel:0560137621">Appeler le service commercial</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>6</dt><dd>gammes de tapis</dd></div>
+            <div><dt>Sur mesure</dt><dd>dimensions &amp; motifs</dd></div>
+            <div><dt>Dim. – Jeu.</dt><dd>08:00 – 16:00</dd></div>
+          </dl>
+        </div>
+        <div class="hero-media reveal">
+          <img src="assets/images/hero.jpg" alt="Salon lumineux avec un grand tapis Brillant aux motifs dorés et verts" fetchpriority="high">
+          <div class="hero-card">
+            <strong>Fabriqué avec soin</strong>
+            <span>Des finitions nettes, des couleurs durables et un rendu premium.</span>
+          </div>
+          <span class="hero-badge">Fabrication de tapis &amp; moquettes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bande défilante -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Salon ✦</span><span>Chambre ✦</span><span>Cuisine ✦</span><span>Couloir ✦</span><span>Tapis de prière ✦</span><span>Salle de bain ✦</span>
+        <span>Salon ✦</span><span>Chambre ✦</span><span>Cuisine ✦</span><span>Couloir ✦</span><span>Tapis de prière ✦</span><span>Salle de bain ✦</span>
+      </div>
+    </div>
+
+    <!-- Nos tapis -->
+    <section id="tapis" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Notre catalogue</p>
+          <h2>Nos tapis</h2>
+          <p>Choisissez une pièce, puis contactez-nous pour les dimensions, les couleurs et un devis. Filtrez par catégorie :</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les tapis par pièce">
+          <button class="filter active" data-filter="all">Tous</button>
+          <button class="filter" data-filter="salon">Salon</button>
+          <button class="filter" data-filter="chambre">Chambre</button>
+          <button class="filter" data-filter="cuisine">Cuisine</button>
+          <button class="filter" data-filter="couloir">Couloir</button>
+          <button class="filter" data-filter="priere">Tapis de prière</button>
+          <button class="filter" data-filter="salle-bain">Salle de bain</button>
+        </div>
+
+        <div class="cards" id="tapisCards">
+          <article class="card reveal" data-category="salon">
+            <img src="assets/images/salon.jpg" alt="Grand tapis de salon aux motifs traditionnels" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Pièce de vie</span>
+              <h3>Tapis Salon</h3>
+              <p>Grands formats aux motifs riches pour ancrer le salon et apporter chaleur et élégance.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20tapis%20de%20SALON.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="chambre">
+            <img src="assets/images/chambre.jpg" alt="Tapis doux et moelleux de chambre" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Confort</span>
+              <h3>Tapis Chambre</h3>
+              <p>Des fibres douces et confortables sous les pieds, dans des tons apaisants.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20tapis%20de%20CHAMBRE.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="cuisine">
+            <img src="assets/images/cuisine.jpg" alt="Tapis de cuisine aux motifs modernes" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Pratique</span>
+              <h3>Tapis Cuisine</h3>
+              <p>Des modèles adaptés à la cuisine, faciles à vivre au quotidien.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20tapis%20de%20CUISINE.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="couloir">
+            <img src="assets/images/couloir.jpg" alt="Tapis de couloir long aux motifs en médaillon" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Longueur</span>
+              <h3>Tapis Couloir</h3>
+              <p>Des tapis allongés qui structurent les passages et protègent le sol.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20tapis%20de%20COULOIR.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="priere">
+            <img src="assets/images/priere.jpg" alt="Tapis de prière aux motifs géométriques traditionnels" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Tradition</span>
+              <h3>Tapis de prière</h3>
+              <p>Des modèles respectueux et soignés, aux motifs géométriques élégants.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20TAPIS%20DE%20PRI%C3%88RE.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="salle-bain">
+            <img src="assets/images/salle-bain.jpg" alt="Tapis absorbant de salle de bain" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Absorbant</span>
+              <h3>Tapis Salle de bain</h3>
+              <p>Doux et absorbants, pour une salle de bain confortable et sûre.</p>
+              <a class="card-link" target="_blank" rel="noopener" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20tapis%20de%20SALLE%20DE%20BAIN.%20Pouvez-vous%20m%27envoyer%20les%20mod%C3%A8les%20et%20les%20prix%20%3F">Demander ce tapis sur WhatsApp →</a>
+            </div>
+          </article>
+        </div>
+        <p id="noResult" class="no-result" hidden>Aucun tapis dans cette catégorie pour le moment.</p>
+      </div>
+    </section>
+
+    <!-- Savoir-faire -->
+    <section id="savoir-faire" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">À propos</p>
+          <h2>Notre savoir-faire</h2>
+          <p>Brillant Algeria fabrique des tapis et des moquettes en Algérie. Notre objectif&nbsp;: un produit beau, durable et adapté à votre espace.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar reveal"><span class="pillar-icon">🧵</span><h3>Fabrication locale</h3><p>Des tapis produits ici, pensés pour les intérieurs algériens et les usages quotidiens.</p></article>
+          <article class="pillar reveal"><span class="pillar-icon">📐</span><h3>Sur mesure</h3><p>Parlez-nous de vos dimensions&nbsp;: nous étudions la solution adaptée à votre pièce.</p></article>
+          <article class="pillar reveal"><span class="pillar-icon">✨</span><h3>Finitions soignées</h3><p>Motifs, couleurs et finitions travaillés pour un rendu net et lumineux.</p></article>
+          <article class="pillar reveal"><span class="pillar-icon">🤝</span><h3>Conseil direct</h3><p>Service commercial, comptabilité, RH et HSE&nbsp;: une équipe joignable par téléphone et WhatsApp.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processus -->
+    <section id="processus" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Comment ça se passe</p>
+          <h2>De la commande à la livraison</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><strong>01</strong><h3>Vous choisissez</h3><p>Contactez le service commercial, choisissez la gamme et donnez vos mesures.</p></li>
+          <li class="reveal"><strong>02</strong><h3>On vous conseille</h3><p>Modèles, couleurs et devis vous sont communiqués avant la fabrication.</p></li>
+          <li class="reveal"><strong>03</strong><h3>On fabrique</h3><p>Votre tapis est fabriqué avec les finitions choisies.</p></li>
+          <li class="reveal"><strong>04</strong><h3>On livre</h3><p>Retrait ou livraison selon votre commande — le samedi est possible sur commande.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="section section-dark">
+      <div class="container">
+        <div class="section-head reveal light">
+          <p class="eyebrow">Nos services</p>
+          <h2>Contacts</h2>
+          <p>Appelez ou écrivez sur WhatsApp&nbsp;: chaque service répond directement.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="hours-card reveal">
+            <h3>🕘 Horaires d’ouverture</h3>
+            <ul>
+              <li><span>Dimanche – Jeudi</span><strong>08:00 – 16:00</strong></li>
+              <li><span>Vendredi</span><strong>Fermé</strong></li>
+              <li><span>Samedi</span><strong>Fermé*</strong></li>
+            </ul>
+            <p class="hours-note">* Ouverture possible le samedi en cas de commande. Contactez-nous d’abord pour planifier votre passage.</p>
+            <a class="btn btn-gold" href="https://wa.me/213560137621?text=Bonjour%2C%20je%20souhaite%20passer%20une%20commande.%20%C3%89tes-vous%20disponible%20le%20samedi%20%3F" target="_blank" rel="noopener">Demander une ouverture le samedi</a>
+          </aside>
+
+          <div class="team">
+            <article class="member reveal">
+              <span class="avatar">YB</span>
+              <div><h3>Yalçin Başalan</h3><p class="role">Gérant</p></div>
+            </article>
+            <article class="member reveal">
+              <span class="avatar">TN</span>
+              <div><h3>Tenini Nourel Imene</h3><p class="role">Assistante de direction et interprète</p></div>
+              <div class="member-actions"><a href="tel:0553918849">📞 0553 918 849</a><a target="_blank" rel="noopener" href="https://wa.me/213553918849">WhatsApp</a></div>
+            </article>
+            <article class="member reveal">
+              <span class="avatar">ZS</span>
+              <div><h3>Zouak Sihem</h3><p class="role">Secrétaire générale</p></div>
+              <div class="member-actions"><a href="tel:0781361415">📞 0781 361 415</a><a target="_blank" rel="noopener" href="https://wa.me/213781361415">WhatsApp</a></div>
+            </article>
+            <article class="member reveal highlight">
+              <span class="avatar">CC</span>
+              <div><h3>Chabane Chaima</h3><p class="role">Service commercial ⭐</p></div>
+              <div class="member-actions"><a href="tel:0560137621">📞 0560 137 621</a><a target="_blank" rel="noopener" href="https://wa.me/213560137621">WhatsApp</a></div>
+            </article>
+            <article class="member reveal">
+              <span class="avatar">RH</span>
+              <div><h3>Ressources humaines</h3><p class="role">Recrutement &amp; personnel</p></div>
+              <div class="member-actions"><a href="tel:0770295082">📞 0770 295 082</a><a target="_blank" rel="noopener" href="https://wa.me/213770295082">WhatsApp</a></div>
+            </article>
+            <article class="member reveal">
+              <span class="avatar">AL</span>
+              <div><h3>Amine Laloui</h3><p class="role">Service comptabilité</p></div>
+              <div class="member-actions"><a href="tel:0770284989">📞 0770 284 989</a><a target="_blank" rel="noopener" href="https://wa.me/213770284989">WhatsApp</a></div>
+            </article>
+            <article class="member reveal">
+              <span class="avatar">HA</span>
+              <div><h3>Habes Amara</h3><p class="role">Responsable HSE</p></div>
+              <div class="member-actions"><a href="tel:0659122613">📞 0659 122 613</a><a target="_blank" rel="noopener" href="https://wa.me/213659122613">WhatsApp</a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demande de devis -->
+    <section id="devis" class="section">
+      <div class="container devis-grid">
+        <div class="reveal">
+          <p class="eyebrow">Devis gratuit</p>
+          <h2>Parlez-nous de votre projet</h2>
+          <p>Remplissez ce formulaire&nbsp;: il ouvre WhatsApp avec votre message déjà préparé pour le service commercial (<strong>0560 137 621</strong>). Aucun compte ni serveur n’est nécessaire.</p>
+          <p class="devis-alt">Vous préférez appeler directement&nbsp;? <a href="tel:0560137621">0560 137 621</a></p>
+        </div>
+        <form id="quoteForm" class="quote-form reveal" novalidate>
+          <label>Nom complet
+            <input type="text" name="name" required placeholder="Votre nom" autocomplete="name">
+          </label>
+          <label>Téléphone
+            <input type="tel" name="phone" placeholder="Ex. 0550 00 00 00" autocomplete="tel">
+          </label>
+          <label>Gamme souhaitée
+            <select name="category">
+              <option>Salon</option><option>Chambre</option><option>Cuisine</option>
+              <option>Couloir</option><option>Tapis de prière</option><option>Salle de bain</option>
+              <option>Autre / sur mesure</option>
+            </select>
+          </label>
+          <label>Dimensions &amp; message
+            <textarea name="message" rows="4" placeholder="Ex. : 2 m × 3 m, motif traditionnel, couleurs bleu et or…"></textarea>
+          </label>
+          <button class="btn btn-dark" type="submit">Envoyer via WhatsApp 💬</button>
+          <p class="form-error" id="formError" hidden>Merci d’indiquer au moins votre nom.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2>Avant de commander</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Est-il possible de commander un tapis sur mesure&nbsp;?</summary>
+            <p>Oui. Indiquez vos dimensions et vos couleurs au service commercial (0560 137 621) et nous vous répondrons avec les options possibles.</p>
+          </details>
+          <details>
+            <summary>Quels sont vos horaires&nbsp;?</summary>
+            <p>Du dimanche au jeudi, de 08:00 à 16:00. Le vendredi et le samedi, nous sommes fermés — sauf ouverture possible le samedi en cas de commande.</p>
+          </details>
+          <details>
+            <summary>Comment passer une commande&nbsp;?</summary>
+            <p>Par téléphone ou WhatsApp auprès du service commercial, ou via le formulaire de devis ci-dessus. Vous pouvez aussi contacter la secrétaire générale ou l’assistante de direction.</p>
+          </details>
+          <details>
+            <summary>Faites-vous des tapis de prière et de salle de bain&nbsp;?</summary>
+            <p>Oui&nbsp;: notre catalogue couvre le salon, la chambre, la cuisine, le couloir, le tapis de prière et la salle de bain.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#accueil"><span class="logo-mark">B</span><span class="logo-text">Brillant <strong>Algeria</strong></span></a>
+        <p>Fabrication de tapis et moquettes.<br>SARL Brillant Algérie.</p>
+      </div>
+      <nav aria-label="Pied de page">
+        <h3>Navigation</h3>
+        <a href="#tapis">Nos tapis</a><a href="#savoir-faire">Savoir-faire</a>
+        <a href="#processus">Processus</a><a href="#contacts">Contacts</a>
+      </nav>
+      <div>
+        <h3>Contact commercial</h3>
+        <p><a href="tel:0560137621">📞 0560 137 621</a><br>
+        <a target="_blank" rel="noopener" href="https://wa.me/213560137621">💬 WhatsApp</a></p>
+        <p>Dimanche – Jeudi · 08:00 – 16:00</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> SARL Brillant Algérie — Tous droits réservés.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/213560137621?text=Bonjour%20Brillant%20Algeria%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener" aria-label="Contacter Brillant Algeria sur WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
